@@ -1,0 +1,1032 @@
+{
+  "df_info": "<class 'pandas.DataFrame'>\nRangeIndex: 96 entries, 0 to 95\nData columns (total 22 columns):\n #   Column             Non-Null Count  Dtype  \n---  ------             --------------  -----  \n 0   name               96 non-null     str    \n 1   energy (kcal/kJ)   96 non-null     str    \n 2   water (g)          96 non-null     float64\n 3   protein (g)        96 non-null     float64\n 4   total fat (g)      96 non-null     float64\n 5   carbohydrates (g)  96 non-null     float64\n 6   fiber (g)          96 non-null     str    \n 7   sugars (g)         96 non-null     str    \n 8   calcium (mg)       96 non-null     int64  \n 9   iron (mg)          96 non-null     float64\n 10  magnessium (mg)    96 non-null     int64  \n 11  phosphorus (mg)    96 non-null     int64  \n 12  potassium (mg)     96 non-null     int64  \n 13  sodium (g)         96 non-null     int64  \n 14  vitamin A (IU)     96 non-null     int64  \n 15  vitamin C (mg)     96 non-null     float64\n 16  vitamin B1 (mg)    96 non-null     float64\n 17  vitamin B2 (mg)    96 non-null     float64\n 18  viatmin B3 (mg)    96 non-null     float64\n 19  vitamin B5 (mg)    96 non-null     float64\n 20  vitamin B6 (mg)    96 non-null     float64\n 21  vitamin E (mg)     96 non-null     str    \ndtypes: float64(11), int64(6), str(5)\nmemory usage: 20.0 KB\n",
+  "assessment": {
+    "shape": [
+      96,
+      22
+    ],
+    "columns": [
+      "name",
+      "energy (kcal/kJ)",
+      "water (g)",
+      "protein (g)",
+      "total fat (g)",
+      "carbohydrates (g)",
+      "fiber (g)",
+      "sugars (g)",
+      "calcium (mg)",
+      "iron (mg)",
+      "magnessium (mg)",
+      "phosphorus (mg)",
+      "potassium (mg)",
+      "sodium (g)",
+      "vitamin A (IU)",
+      "vitamin C (mg)",
+      "vitamin B1 (mg)",
+      "vitamin B2 (mg)",
+      "viatmin B3 (mg)",
+      "vitamin B5 (mg)",
+      "vitamin B6 (mg)",
+      "vitamin E (mg)"
+    ],
+    "dtypes": {
+      "name": "str",
+      "energy (kcal/kJ)": "str",
+      "water (g)": "float64",
+      "protein (g)": "float64",
+      "total fat (g)": "float64",
+      "carbohydrates (g)": "float64",
+      "fiber (g)": "str",
+      "sugars (g)": "str",
+      "calcium (mg)": "int64",
+      "iron (mg)": "float64",
+      "magnessium (mg)": "int64",
+      "phosphorus (mg)": "int64",
+      "potassium (mg)": "int64",
+      "sodium (g)": "int64",
+      "vitamin A (IU)": "int64",
+      "vitamin C (mg)": "float64",
+      "vitamin B1 (mg)": "float64",
+      "vitamin B2 (mg)": "float64",
+      "viatmin B3 (mg)": "float64",
+      "vitamin B5 (mg)": "float64",
+      "vitamin B6 (mg)": "float64",
+      "vitamin E (mg)": "str"
+    },
+    "string_numeric_columns": [
+      "energy (kcal/kJ)",
+      "fiber (g)",
+      "sugars (g)",
+      "vitamin E (mg)"
+    ],
+    "missing_dash_counts": {
+      "fiber (g)": 1,
+      "sugars (g)": 12,
+      "vitamin E (mg)": 12
+    },
+    "exact_duplicate_rows": 2,
+    "duplicate_names": [
+      "Celery, raw",
+      "Celery, cooked"
+    ],
+    "pandas_null_counts": {}
+  },
+  "preprocessing": {
+    "rows_raw": 96,
+    "rows_after_dedup": 94,
+    "removed_duplicates": [
+      "Celery, raw",
+      "Celery, cooked"
+    ],
+    "feature_count": 21,
+    "nulls_before_imputation": {
+      "fiber (g)": 1,
+      "sugars (g)": 12,
+      "vitamin E (mg)": 12
+    },
+    "imputation_medians": {
+      "fiber (g)": 2.2,
+      "sugars (g)": 1.97,
+      "vitamin E (mg)": 0.365
+    },
+    "remaining_nulls": 0,
+    "all_float64": true
+  },
+  "feature_groups": {
+    "macro": [
+      "energy_kcal",
+      "water (g)",
+      "protein (g)",
+      "total fat (g)",
+      "carbohydrates (g)",
+      "fiber (g)",
+      "sugars (g)"
+    ],
+    "micro": [
+      "calcium (mg)",
+      "iron (mg)",
+      "magnessium (mg)",
+      "phosphorus (mg)",
+      "potassium (mg)",
+      "sodium (g)",
+      "vitamin A (IU)",
+      "vitamin C (mg)",
+      "vitamin B1 (mg)",
+      "vitamin B2 (mg)",
+      "viatmin B3 (mg)",
+      "vitamin B5 (mg)",
+      "vitamin B6 (mg)",
+      "vitamin E (mg)"
+    ],
+    "holistic": [
+      "energy_kcal",
+      "water (g)",
+      "protein (g)",
+      "total fat (g)",
+      "carbohydrates (g)",
+      "fiber (g)",
+      "sugars (g)",
+      "calcium (mg)",
+      "iron (mg)",
+      "magnessium (mg)",
+      "phosphorus (mg)",
+      "potassium (mg)",
+      "sodium (g)",
+      "vitamin A (IU)",
+      "vitamin C (mg)",
+      "vitamin B1 (mg)",
+      "vitamin B2 (mg)",
+      "viatmin B3 (mg)",
+      "vitamin B5 (mg)",
+      "vitamin B6 (mg)",
+      "vitamin E (mg)"
+    ]
+  },
+  "outliers": [
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "total fat (g)",
+      "raw_value": 49.66,
+      "z_score": 9.47
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "viatmin B3 (mg)",
+      "raw_value": 13.525,
+      "z_score": 9.25
+    },
+    {
+      "vegetable": "Garlic, raw",
+      "feature": "vitamin B6 (mg)",
+      "raw_value": 1.235,
+      "z_score": 8.24
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "energy_kcal",
+      "raw_value": 585.0,
+      "z_score": 7.99
+    },
+    {
+      "vegetable": "Chard, swiss, raw",
+      "feature": "vitamin B2 (mg)",
+      "raw_value": 0.9,
+      "z_score": 7.8
+    },
+    {
+      "vegetable": "Celeriac, raw",
+      "feature": "carbohydrates (g)",
+      "raw_value": 90.2,
+      "z_score": 7.34
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "water (g)",
+      "raw_value": 1.55,
+      "z_score": -6.68
+    },
+    {
+      "vegetable": "Tomatoes, red, ripe, stewed",
+      "feature": "sodium (g)",
+      "raw_value": 455.0,
+      "z_score": 6.62
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "vitamin E (mg)",
+      "raw_value": 6.93,
+      "z_score": 6.6
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "protein (g)",
+      "raw_value": 23.68,
+      "z_score": 6.34
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "phosphorus (mg)",
+      "raw_value": 358.0,
+      "z_score": 5.88
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "vitamin B5 (mg)",
+      "raw_value": 1.395,
+      "z_score": 5.54
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "magnessium (mg)",
+      "raw_value": 176.0,
+      "z_score": 5.52
+    },
+    {
+      "vegetable": "Peanuts, dry-roasted",
+      "feature": "vitamin B1 (mg)",
+      "raw_value": 0.438,
+      "z_score": 5.43
+    },
+    {
+      "vegetable": "Peppers, sweet, yellow, raw",
+      "feature": "vitamin C (mg)",
+      "raw_value": 183.5,
+      "z_score": 4.58
+    },
+    {
+      "vegetable": "Soybeans, cooked",
+      "feature": "iron (mg)",
+      "raw_value": 5.14,
+      "z_score": 4.51
+    },
+    {
+      "vegetable": "Beet greens, cooked",
+      "feature": "potassium (mg)",
+      "raw_value": 909.0,
+      "z_score": 4.28
+    },
+    {
+      "vegetable": "Soybeans, cooked",
+      "feature": "protein (g)",
+      "raw_value": 16.64,
+      "z_score": 4.21
+    },
+    {
+      "vegetable": "Peppers, sweet, red, cooked",
+      "feature": "vitamin C (mg)",
+      "raw_value": 171.0,
+      "z_score": 4.21
+    }
+  ],
+  "pair_evaluation": {
+    "macro": {
+      "num_pairs": 30,
+      "num_queries": 60,
+      "hit_at_1": 0.2167,
+      "hit_at_3": 0.3167,
+      "hit_at_5": 0.45,
+      "mrr": 0.3224,
+      "mean_rank": 15.35,
+      "median_rank": 7.0,
+      "mean_pair_similarity": 0.7505
+    },
+    "micro": {
+      "num_pairs": 30,
+      "num_queries": 60,
+      "hit_at_1": 0.7,
+      "hit_at_3": 0.7667,
+      "hit_at_5": 0.8,
+      "mrr": 0.7627,
+      "mean_rank": 4.55,
+      "median_rank": 1.0,
+      "mean_pair_similarity": 0.8291
+    },
+    "holistic": {
+      "num_pairs": 30,
+      "num_queries": 60,
+      "hit_at_1": 0.75,
+      "hit_at_3": 0.8333,
+      "hit_at_5": 0.85,
+      "mrr": 0.8024,
+      "mean_rank": 5.2,
+      "median_rank": 1.0,
+      "mean_pair_similarity": 0.8011
+    }
+  },
+  "pair_count": 30,
+  "single_results": [
+    {
+      "query": "Beet greens, raw",
+      "engine": "macro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Broccoli, cooked",
+          "similarity_score": 0.9819,
+          "energy_kcal": 35.0,
+          "protein (g)": 2.38,
+          "carbohydrates (g)": 7.18,
+          "total fat (g)": 0.41,
+          "water (g)": 89.25
+        },
+        {
+          "rank": 2,
+          "vegetable": "Endive, raw",
+          "similarity_score": 0.9128,
+          "energy_kcal": 17.0,
+          "protein (g)": 1.25,
+          "carbohydrates (g)": 3.35,
+          "total fat (g)": 0.2,
+          "water (g)": 93.79
+        },
+        {
+          "rank": 3,
+          "vegetable": "Beet greens, cooked",
+          "similarity_score": 0.8972,
+          "energy_kcal": 27.0,
+          "protein (g)": 2.57,
+          "carbohydrates (g)": 5.46,
+          "total fat (g)": 0.2,
+          "water (g)": 89.13
+        },
+        {
+          "rank": 4,
+          "vegetable": "Dandelion greens, cooked",
+          "similarity_score": 0.8858,
+          "energy_kcal": 33.0,
+          "protein (g)": 2.0,
+          "carbohydrates (g)": 6.4,
+          "total fat (g)": 0.6,
+          "water (g)": 89.8
+        },
+        {
+          "rank": 5,
+          "vegetable": "Broccoli raab or Broccoli rabe, raw",
+          "similarity_score": 0.8585,
+          "energy_kcal": 22.0,
+          "protein (g)": 3.17,
+          "carbohydrates (g)": 2.85,
+          "total fat (g)": 0.49,
+          "water (g)": 92.55
+        }
+      ]
+    },
+    {
+      "query": "Beet greens, raw",
+      "engine": "micro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Beet greens, cooked",
+          "similarity_score": 0.9741,
+          "vitamin A (IU)": 7654.0,
+          "vitamin C (mg)": 24.9,
+          "potassium (mg)": 909.0,
+          "calcium (mg)": 114.0,
+          "iron (mg)": 1.9
+        },
+        {
+          "rank": 2,
+          "vegetable": "Chard, swiss, cooked",
+          "similarity_score": 0.8517,
+          "vitamin A (IU)": 6124.0,
+          "vitamin C (mg)": 18.0,
+          "potassium (mg)": 549.0,
+          "calcium (mg)": 58.0,
+          "iron (mg)": 2.26
+        },
+        {
+          "rank": 3,
+          "vegetable": "Spinach, raw",
+          "similarity_score": 0.8228,
+          "vitamin A (IU)": 9377.0,
+          "vitamin C (mg)": 28.1,
+          "potassium (mg)": 558.0,
+          "calcium (mg)": 99.0,
+          "iron (mg)": 2.71
+        },
+        {
+          "rank": 4,
+          "vegetable": "Spinach, cooked",
+          "similarity_score": 0.7396,
+          "vitamin A (IU)": 10481.0,
+          "vitamin C (mg)": 9.8,
+          "potassium (mg)": 466.0,
+          "calcium (mg)": 136.0,
+          "iron (mg)": 3.57
+        },
+        {
+          "rank": 5,
+          "vegetable": "Dandelion greens, raw",
+          "similarity_score": 0.6117,
+          "vitamin A (IU)": 10161.0,
+          "vitamin C (mg)": 35.0,
+          "potassium (mg)": 397.0,
+          "calcium (mg)": 187.0,
+          "iron (mg)": 3.1
+        }
+      ]
+    },
+    {
+      "query": "Beet greens, raw",
+      "engine": "holistic",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Beet greens, cooked",
+          "similarity_score": 0.9664,
+          "energy_kcal": 27.0,
+          "protein (g)": 2.57,
+          "carbohydrates (g)": 5.46,
+          "vitamin A (IU)": 7654.0,
+          "vitamin C (mg)": 24.9
+        },
+        {
+          "rank": 2,
+          "vegetable": "Chard, swiss, cooked",
+          "similarity_score": 0.8405,
+          "energy_kcal": 20.0,
+          "protein (g)": 1.88,
+          "carbohydrates (g)": 4.13,
+          "vitamin A (IU)": 6124.0,
+          "vitamin C (mg)": 18.0
+        },
+        {
+          "rank": 3,
+          "vegetable": "Spinach, raw",
+          "similarity_score": 0.8177,
+          "energy_kcal": 23.0,
+          "protein (g)": 2.86,
+          "carbohydrates (g)": 3.63,
+          "vitamin A (IU)": 9377.0,
+          "vitamin C (mg)": 28.1
+        },
+        {
+          "rank": 4,
+          "vegetable": "Spinach, cooked",
+          "similarity_score": 0.7452,
+          "energy_kcal": 23.0,
+          "protein (g)": 2.97,
+          "carbohydrates (g)": 3.75,
+          "vitamin A (IU)": 10481.0,
+          "vitamin C (mg)": 9.8
+        },
+        {
+          "rank": 5,
+          "vegetable": "Dandelion greens, raw",
+          "similarity_score": 0.62,
+          "energy_kcal": 45.0,
+          "protein (g)": 2.7,
+          "carbohydrates (g)": 9.2,
+          "vitamin A (IU)": 10161.0,
+          "vitamin C (mg)": 35.0
+        }
+      ]
+    },
+    {
+      "query": "Tomatoes, red, ripe, raw",
+      "engine": "macro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Squash, summer, zucchini or courgette, includes skin, raw",
+          "similarity_score": 0.9929,
+          "energy_kcal": 17.0,
+          "protein (g)": 1.21,
+          "carbohydrates (g)": 3.11,
+          "total fat (g)": 0.32,
+          "water (g)": 94.79
+        },
+        {
+          "rank": 2,
+          "vegetable": "Celery, cooked",
+          "similarity_score": 0.9863,
+          "energy_kcal": 18.0,
+          "protein (g)": 0.83,
+          "carbohydrates (g)": 4.0,
+          "total fat (g)": 0.16,
+          "water (g)": 94.11
+        },
+        {
+          "rank": 3,
+          "vegetable": "Peppers, sweet, green, raw",
+          "similarity_score": 0.9859,
+          "energy_kcal": 20.0,
+          "protein (g)": 0.86,
+          "carbohydrates (g)": 4.64,
+          "total fat (g)": 0.17,
+          "water (g)": 93.89
+        },
+        {
+          "rank": 4,
+          "vegetable": "Cabbage, common, cooked",
+          "similarity_score": 0.9777,
+          "energy_kcal": 23.0,
+          "protein (g)": 1.27,
+          "carbohydrates (g)": 5.51,
+          "total fat (g)": 0.06,
+          "water (g)": 92.57
+        },
+        {
+          "rank": 5,
+          "vegetable": "Lettuce, iceberg (includes crisphead types), raw",
+          "similarity_score": 0.9555,
+          "energy_kcal": 14.0,
+          "protein (g)": 0.9,
+          "carbohydrates (g)": 2.97,
+          "total fat (g)": 0.14,
+          "water (g)": 95.64
+        }
+      ]
+    },
+    {
+      "query": "Tomatoes, red, ripe, raw",
+      "engine": "micro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Lettuce, iceberg (includes crisphead types), raw",
+          "similarity_score": 0.9302,
+          "vitamin A (IU)": 502.0,
+          "vitamin C (mg)": 2.8,
+          "potassium (mg)": 141.0,
+          "calcium (mg)": 18.0,
+          "iron (mg)": 0.41
+        },
+        {
+          "rank": 2,
+          "vegetable": "Eggplant or Aubergine, cooked",
+          "similarity_score": 0.9184,
+          "vitamin A (IU)": 37.0,
+          "vitamin C (mg)": 1.3,
+          "potassium (mg)": 123.0,
+          "calcium (mg)": 6.0,
+          "iron (mg)": 0.25
+        },
+        {
+          "rank": 3,
+          "vegetable": "Onions, cooked",
+          "similarity_score": 0.9079,
+          "vitamin A (IU)": 2.0,
+          "vitamin C (mg)": 5.2,
+          "potassium (mg)": 166.0,
+          "calcium (mg)": 22.0,
+          "iron (mg)": 0.24
+        },
+        {
+          "rank": 4,
+          "vegetable": "Turnips or swede, cooked",
+          "similarity_score": 0.9079,
+          "vitamin A (IU)": 0.0,
+          "vitamin C (mg)": 11.6,
+          "potassium (mg)": 177.0,
+          "calcium (mg)": 33.0,
+          "iron (mg)": 0.18
+        },
+        {
+          "rank": 5,
+          "vegetable": "Onions, raw",
+          "similarity_score": 0.9008,
+          "vitamin A (IU)": 2.0,
+          "vitamin C (mg)": 7.4,
+          "potassium (mg)": 146.0,
+          "calcium (mg)": 23.0,
+          "iron (mg)": 0.21
+        }
+      ]
+    },
+    {
+      "query": "Tomatoes, red, ripe, raw",
+      "engine": "holistic",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Lettuce, iceberg (includes crisphead types), raw",
+          "similarity_score": 0.9359,
+          "energy_kcal": 14.0,
+          "protein (g)": 0.9,
+          "carbohydrates (g)": 2.97,
+          "vitamin A (IU)": 502.0,
+          "vitamin C (mg)": 2.8
+        },
+        {
+          "rank": 2,
+          "vegetable": "Turnips or swede, cooked",
+          "similarity_score": 0.9132,
+          "energy_kcal": 22.0,
+          "protein (g)": 0.71,
+          "carbohydrates (g)": 5.06,
+          "vitamin A (IU)": 0.0,
+          "vitamin C (mg)": 11.6
+        },
+        {
+          "rank": 3,
+          "vegetable": "Radishes, raw",
+          "similarity_score": 0.8995,
+          "energy_kcal": 16.0,
+          "protein (g)": 0.68,
+          "carbohydrates (g)": 3.4,
+          "vitamin A (IU)": 7.0,
+          "vitamin C (mg)": 14.8
+        },
+        {
+          "rank": 4,
+          "vegetable": "Cucumber, with peel, raw",
+          "similarity_score": 0.8795,
+          "energy_kcal": 15.0,
+          "protein (g)": 0.65,
+          "carbohydrates (g)": 3.63,
+          "vitamin A (IU)": 105.0,
+          "vitamin C (mg)": 2.8
+        },
+        {
+          "rank": 5,
+          "vegetable": "Squash, summer, zucchini or courgette, includes skin, raw",
+          "similarity_score": 0.8749,
+          "energy_kcal": 17.0,
+          "protein (g)": 1.21,
+          "carbohydrates (g)": 3.11,
+          "vitamin A (IU)": 200.0,
+          "vitamin C (mg)": 17.9
+        }
+      ]
+    },
+    {
+      "query": "Peppers, sweet, red, raw",
+      "engine": "holistic",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Peppers, sweet, red, cooked",
+          "similarity_score": 0.9406,
+          "energy_kcal": 28.0,
+          "protein (g)": 0.92,
+          "carbohydrates (g)": 6.7,
+          "vitamin A (IU)": 2941.0,
+          "vitamin C (mg)": 171.0
+        },
+        {
+          "rank": 2,
+          "vegetable": "Peppers, sweet, yellow, raw",
+          "similarity_score": 0.8179,
+          "energy_kcal": 27.0,
+          "protein (g)": 1.0,
+          "carbohydrates (g)": 6.32,
+          "vitamin A (IU)": 200.0,
+          "vitamin C (mg)": 183.5
+        },
+        {
+          "rank": 3,
+          "vegetable": "Peppers, sweet, green, cooked",
+          "similarity_score": 0.7651,
+          "energy_kcal": 28.0,
+          "protein (g)": 0.92,
+          "carbohydrates (g)": 6.7,
+          "vitamin A (IU)": 468.0,
+          "vitamin C (mg)": 74.4
+        },
+        {
+          "rank": 4,
+          "vegetable": "Peppers, sweet, green, raw",
+          "similarity_score": 0.7447,
+          "energy_kcal": 20.0,
+          "protein (g)": 0.86,
+          "carbohydrates (g)": 4.64,
+          "vitamin A (IU)": 370.0,
+          "vitamin C (mg)": 80.4
+        },
+        {
+          "rank": 5,
+          "vegetable": "Cabbage, red, raw",
+          "similarity_score": 0.6572,
+          "energy_kcal": 31.0,
+          "protein (g)": 1.44,
+          "carbohydrates (g)": 7.37,
+          "vitamin A (IU)": 1116.0,
+          "vitamin C (mg)": 57.0
+        }
+      ]
+    },
+    {
+      "query": "Lettuce, cos or romaine, raw",
+      "engine": "holistic",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Lettuce, green leaf, raw",
+          "similarity_score": 0.9521,
+          "energy_kcal": 15.0,
+          "protein (g)": 1.36,
+          "carbohydrates (g)": 2.87,
+          "vitamin A (IU)": 7405.0,
+          "vitamin C (mg)": 9.2
+        },
+        {
+          "rank": 2,
+          "vegetable": "Lettuce, red leaf, raw",
+          "similarity_score": 0.9352,
+          "energy_kcal": 16.0,
+          "protein (g)": 1.33,
+          "carbohydrates (g)": 2.26,
+          "vitamin A (IU)": 7492.0,
+          "vitamin C (mg)": 3.7
+        },
+        {
+          "rank": 3,
+          "vegetable": "Lettuce, butterhead, raw",
+          "similarity_score": 0.8404,
+          "energy_kcal": 13.0,
+          "protein (g)": 1.35,
+          "carbohydrates (g)": 2.23,
+          "vitamin A (IU)": 3312.0,
+          "vitamin C (mg)": 3.7
+        },
+        {
+          "rank": 4,
+          "vegetable": "Pumpkin, cooked",
+          "similarity_score": 0.8156,
+          "energy_kcal": 20.0,
+          "protein (g)": 0.72,
+          "carbohydrates (g)": 4.9,
+          "vitamin A (IU)": 4992.0,
+          "vitamin C (mg)": 4.7
+        },
+        {
+          "rank": 5,
+          "vegetable": "Pumpkin, raw",
+          "similarity_score": 0.7348,
+          "energy_kcal": 26.0,
+          "protein (g)": 1.0,
+          "carbohydrates (g)": 6.5,
+          "vitamin A (IU)": 7384.0,
+          "vitamin C (mg)": 9.0
+        }
+      ]
+    },
+    {
+      "query": "Lentils, cooked",
+      "engine": "macro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Pinto beans, cooked",
+          "similarity_score": 0.9724,
+          "energy_kcal": 143.0,
+          "protein (g)": 9.01,
+          "carbohydrates (g)": 26.22,
+          "total fat (g)": 0.65,
+          "water (g)": 62.95
+        },
+        {
+          "rank": 2,
+          "vegetable": "Broadbeans, cooked",
+          "similarity_score": 0.9717,
+          "energy_kcal": 100.0,
+          "protein (g)": 7.6,
+          "carbohydrates (g)": 19.65,
+          "total fat (g)": 0.4,
+          "water (g)": 71.54
+        },
+        {
+          "rank": 3,
+          "vegetable": "French beans, cooked",
+          "similarity_score": 0.971,
+          "energy_kcal": 129.0,
+          "protein (g)": 7.05,
+          "carbohydrates (g)": 24.02,
+          "total fat (g)": 0.76,
+          "water (g)": 66.57
+        },
+        {
+          "rank": 4,
+          "vegetable": "Navy beans, cooked",
+          "similarity_score": 0.9652,
+          "energy_kcal": 140.0,
+          "protein (g)": 8.23,
+          "carbohydrates (g)": 26.05,
+          "total fat (g)": 0.62,
+          "water (g)": 63.81
+        },
+        {
+          "rank": 5,
+          "vegetable": "Kidney beans, cooked",
+          "similarity_score": 0.9394,
+          "energy_kcal": 127.0,
+          "protein (g)": 8.67,
+          "carbohydrates (g)": 22.8,
+          "total fat (g)": 0.5,
+          "water (g)": 66.94
+        }
+      ]
+    }
+  ],
+  "missing_queries": [
+    {
+      "query": "Peppers",
+      "status": "not_found",
+      "message": "Vegetable(s) not found: Peppers. Did you mean: Peppers, sweet, green, raw, Peppers, sweet, green, cooked, Peppers, sweet, red, raw, Peppers, sweet, red, cooked, Peppers, sweet, yellow, raw?",
+      "suggestions": [
+        "Peppers, sweet, green, raw",
+        "Peppers, sweet, green, cooked",
+        "Peppers, sweet, red, raw",
+        "Peppers, sweet, red, cooked",
+        "Peppers, sweet, yellow, raw"
+      ]
+    },
+    {
+      "query": "Lettuce",
+      "status": "not_found",
+      "message": "Vegetable(s) not found: Lettuce. Did you mean: Lettuce, butterhead, raw, Lettuce, cos or romaine, raw, Lettuce, green leaf, raw, Lettuce, iceberg (includes crisphead types), raw, Lettuce, red leaf, raw?",
+      "suggestions": [
+        "Lettuce, butterhead, raw",
+        "Lettuce, cos or romaine, raw",
+        "Lettuce, green leaf, raw",
+        "Lettuce, iceberg (includes crisphead types), raw",
+        "Lettuce, red leaf, raw"
+      ]
+    },
+    {
+      "query": "Avocado",
+      "status": "not_found",
+      "message": "Vegetable(s) not found: Avocado. No close vegetable names found in dataset.",
+      "suggestions": []
+    }
+  ],
+  "profile_queries": [
+    {
+      "liked": [
+        "Spinach, raw",
+        "Kale, raw"
+      ],
+      "engine": "micro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Spinach, cooked",
+          "similarity_score": 0.8183,
+          "vitamin A (IU)": 10481.0,
+          "vitamin C (mg)": 9.8,
+          "potassium (mg)": 466.0,
+          "calcium (mg)": 136.0,
+          "iron (mg)": 3.57
+        },
+        {
+          "rank": 2,
+          "vegetable": "Dandelion greens, raw",
+          "similarity_score": 0.7654,
+          "vitamin A (IU)": 10161.0,
+          "vitamin C (mg)": 35.0,
+          "potassium (mg)": 397.0,
+          "calcium (mg)": 187.0,
+          "iron (mg)": 3.1
+        },
+        {
+          "rank": 3,
+          "vegetable": "Cress, garden, raw",
+          "similarity_score": 0.7607,
+          "vitamin A (IU)": 6971.0,
+          "vitamin C (mg)": 69.0,
+          "potassium (mg)": 606.0,
+          "calcium (mg)": 81.0,
+          "iron (mg)": 1.3
+        },
+        {
+          "rank": 4,
+          "vegetable": "Beet greens, raw",
+          "similarity_score": 0.69,
+          "vitamin A (IU)": 6326.0,
+          "vitamin C (mg)": 30.0,
+          "potassium (mg)": 762.0,
+          "calcium (mg)": 117.0,
+          "iron (mg)": 2.57
+        },
+        {
+          "rank": 5,
+          "vegetable": "Beet greens, cooked",
+          "similarity_score": 0.6482,
+          "vitamin A (IU)": 7654.0,
+          "vitamin C (mg)": 24.9,
+          "potassium (mg)": 909.0,
+          "calcium (mg)": 114.0,
+          "iron (mg)": 1.9
+        }
+      ]
+    },
+    {
+      "liked": [
+        "Kidney beans, cooked",
+        "Lentils, cooked"
+      ],
+      "engine": "macro",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Pinto beans, cooked",
+          "similarity_score": 0.9906,
+          "energy_kcal": 143.0,
+          "protein (g)": 9.01,
+          "carbohydrates (g)": 26.22,
+          "total fat (g)": 0.65,
+          "water (g)": 62.95
+        },
+        {
+          "rank": 2,
+          "vegetable": "Broadbeans, cooked",
+          "similarity_score": 0.9848,
+          "energy_kcal": 100.0,
+          "protein (g)": 7.6,
+          "carbohydrates (g)": 19.65,
+          "total fat (g)": 0.4,
+          "water (g)": 71.54
+        },
+        {
+          "rank": 3,
+          "vegetable": "Navy beans, cooked",
+          "similarity_score": 0.9684,
+          "energy_kcal": 140.0,
+          "protein (g)": 8.23,
+          "carbohydrates (g)": 26.05,
+          "total fat (g)": 0.62,
+          "water (g)": 63.81
+        },
+        {
+          "rank": 4,
+          "vegetable": "French beans, cooked",
+          "similarity_score": 0.9468,
+          "energy_kcal": 129.0,
+          "protein (g)": 7.05,
+          "carbohydrates (g)": 24.02,
+          "total fat (g)": 0.76,
+          "water (g)": 66.57
+        },
+        {
+          "rank": 5,
+          "vegetable": "Wasabi, root, raw",
+          "similarity_score": 0.9159,
+          "energy_kcal": 109.0,
+          "protein (g)": 4.8,
+          "carbohydrates (g)": 23.54,
+          "total fat (g)": 0.63,
+          "water (g)": 69.11
+        }
+      ]
+    },
+    {
+      "liked": [
+        "Peppers, sweet, red, raw",
+        "Broccoli, raw"
+      ],
+      "engine": "holistic",
+      "status": "ok",
+      "top_5": [
+        {
+          "rank": 1,
+          "vegetable": "Peppers, sweet, red, cooked",
+          "similarity_score": 0.8479,
+          "energy_kcal": 28.0,
+          "protein (g)": 0.92,
+          "carbohydrates (g)": 6.7,
+          "vitamin A (IU)": 2941.0,
+          "vitamin C (mg)": 171.0
+        },
+        {
+          "rank": 2,
+          "vegetable": "Peppers, sweet, yellow, raw",
+          "similarity_score": 0.8344,
+          "energy_kcal": 27.0,
+          "protein (g)": 1.0,
+          "carbohydrates (g)": 6.32,
+          "vitamin A (IU)": 200.0,
+          "vitamin C (mg)": 183.5
+        },
+        {
+          "rank": 3,
+          "vegetable": "Broccoli, cooked",
+          "similarity_score": 0.7316,
+          "energy_kcal": 35.0,
+          "protein (g)": 2.38,
+          "carbohydrates (g)": 7.18,
+          "vitamin A (IU)": 1548.0,
+          "vitamin C (mg)": 64.9
+        },
+        {
+          "rank": 4,
+          "vegetable": "Peppers, sweet, green, raw",
+          "similarity_score": 0.6543,
+          "energy_kcal": 20.0,
+          "protein (g)": 0.86,
+          "carbohydrates (g)": 4.64,
+          "vitamin A (IU)": 370.0,
+          "vitamin C (mg)": 80.4
+        },
+        {
+          "rank": 5,
+          "vegetable": "Brussels Sprouts, cooked",
+          "similarity_score": 0.6367,
+          "energy_kcal": 36.0,
+          "protein (g)": 2.55,
+          "carbohydrates (g)": 7.1,
+          "vitamin A (IU)": 775.0,
+          "vitamin C (mg)": 62.0
+        }
+      ]
+    }
+  ],
+  "figures": [
+    "reports\\figures\\01_nutritional_distributions.png",
+    "reports\\figures\\02_feature_correlation_heatmap.png",
+    "reports\\figures\\03_similarity_heatmaps.png",
+    "reports\\figures\\04_validation_benchmark.png"
+  ]
+}
